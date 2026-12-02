@@ -1,6 +1,15 @@
 {
   "app": {
-    "name": "Livva"
+    "name": "Livva",
+    "loading": "Cargando contenido",
+    "skipToContent": "Saltar al contenido principal",
+    "languageSelector": "Selector de idioma",
+    "homeLabel": "Inicio de Livva",
+    "languages": {
+      "en": "Inglés",
+      "es": "Español"
+    },
+    "apiErrorSummary": "Motivo"
   },
   "navigation": {
     "main": "Navegación principal",
@@ -19,7 +28,9 @@
     "register": "Crear cuenta",
     "profile": "Mi perfil",
     "notifications": "Notificaciones",
-    "logout": "Cerrar sesión"
+    "logout": "Cerrar sesión",
+    "indemnities": "Indemnizaciones",
+    "catalog": "Comparar seguros"
   },
   "home": {
     "pageTitle": "Inicio",
@@ -159,7 +170,6 @@
       "cancel": "Cancelar",
       "submit": "Enviar solicitud",
       "cancelApplication": "Cancelar solicitud"
-
     },
     "form": {
       "title": "Solicitar seguro vehicular",
@@ -182,14 +192,12 @@
     "messages": {
       "created": "Solicitud registrada correctamente.",
       "cancelled": "Solicitud cancelada correctamente."
-
     },
     "errors": {
       "load": "No se pudieron cargar las solicitudes.",
       "create": "No se pudo registrar la solicitud.",
       "invalidData": "Los datos de la solicitud no son válidos.",
       "cancel": "No se pudo cancelar la solicitud."
-
     }
   },
   "lifeApplications": {
@@ -243,66 +251,66 @@
     }
   },
   "beneficiaries": {
-      "pageTitle": "Beneficiarios",
-      "sectionLabel": "Gestión de beneficiarios",
-      "title": "Mis beneficiarios",
-      "description": "Consulta y mantén actualizada la información de los beneficiarios de tus pólizas de vida.",
-      "empty": "No hay beneficiarios registrados.",
-      "noLifePolicies": "Necesitas una póliza de vida activa para registrar beneficiarios.",
-      "fields": {
-        "policy": "Póliza de vida",
-        "fullName": "Nombre completo",
-        "documentType": "Tipo de documento",
-        "documentNumber": "Número de documento",
-        "document": "Documento",
-        "relationship": "Parentesco",
-        "birthDate": "Fecha de nacimiento",
-        "percentage": "Porcentaje de participación"
-      },
-      "documentTypes": {
-        "dni": "DNI",
-        "foreignCard": "Carné de extranjería",
-        "passport": "Pasaporte"
-      },
-      "relationships": {
-        "spouse": "Cónyuge",
-        "child": "Hijo/a",
-        "parent": "Padre o madre",
-        "sibling": "Hermano/a",
-        "other": "Otro"
-      },
-      "form": {
-        "createTitle": "Registrar beneficiario",
-        "editTitle": "Editar beneficiario",
-        "selectPolicy": "Selecciona una póliza",
-        "selectDocumentType": "Selecciona un documento",
-        "selectRelationship": "Selecciona el parentesco"
-      },
-      "actions": {
-        "add": "Agregar beneficiario",
-        "edit": "Editar",
-        "column": "Acciones",
-        "cancel": "Cancelar",
-        "save": "Guardar"
-      },
-      "validation": {
-        "required": "Este campo es obligatorio.",
-        "document": "Ingresa un documento válido de 8 a 12 caracteres.",
-        "birthDate": "Ingresa una fecha de nacimiento válida.",
-        "percentage": "El porcentaje debe estar entre 1 y 100.",
-        "totalPercentage": "Solo queda disponible un {available}% para esta póliza."
-      },
-      "messages": {
-        "created": "Beneficiario registrado correctamente.",
-        "updated": "Beneficiario actualizado correctamente."
-      },
-      "errors": {
-        "load": "No se pudieron cargar los beneficiarios.",
-        "create": "No se pudo registrar el beneficiario.",
-        "update": "No se pudo actualizar el beneficiario.",
-        "notFound": "No se encontró el beneficiario."
-      }
+    "pageTitle": "Beneficiarios",
+    "sectionLabel": "Gestión de beneficiarios",
+    "title": "Mis beneficiarios",
+    "description": "Consulta y mantén actualizada la información de los beneficiarios de tus pólizas de vida.",
+    "empty": "No hay beneficiarios registrados.",
+    "noLifePolicies": "Necesitas una póliza de vida activa para registrar beneficiarios.",
+    "fields": {
+      "policy": "Póliza de vida",
+      "fullName": "Nombre completo",
+      "documentType": "Tipo de documento",
+      "documentNumber": "Número de documento",
+      "document": "Documento",
+      "relationship": "Parentesco",
+      "birthDate": "Fecha de nacimiento",
+      "percentage": "Porcentaje de participación"
     },
+    "documentTypes": {
+      "dni": "DNI",
+      "foreignCard": "Carné de extranjería",
+      "passport": "Pasaporte"
+    },
+    "relationships": {
+      "spouse": "Cónyuge",
+      "child": "Hijo/a",
+      "parent": "Padre o madre",
+      "sibling": "Hermano/a",
+      "other": "Otro"
+    },
+    "form": {
+      "createTitle": "Registrar beneficiario",
+      "editTitle": "Editar beneficiario",
+      "selectPolicy": "Selecciona una póliza",
+      "selectDocumentType": "Selecciona un documento",
+      "selectRelationship": "Selecciona el parentesco"
+    },
+    "actions": {
+      "add": "Agregar beneficiario",
+      "edit": "Editar",
+      "column": "Acciones",
+      "cancel": "Cancelar",
+      "save": "Guardar"
+    },
+    "validation": {
+      "required": "Este campo es obligatorio.",
+      "document": "Ingresa un documento válido de 8 a 12 caracteres.",
+      "birthDate": "Ingresa una fecha de nacimiento válida.",
+      "percentage": "El porcentaje debe estar entre 1 y 100.",
+      "totalPercentage": "Solo queda disponible un {available}% para esta póliza."
+    },
+    "messages": {
+      "created": "Beneficiario registrado correctamente.",
+      "updated": "Beneficiario actualizado correctamente."
+    },
+    "errors": {
+      "load": "No se pudieron cargar los beneficiarios.",
+      "create": "No se pudo registrar el beneficiario.",
+      "update": "No se pudo actualizar el beneficiario.",
+      "notFound": "No se encontró el beneficiario."
+    }
+  },
   "policies": {
     "pageTitle": "Pólizas",
     "detailPageTitle": "Detalle de póliza",
@@ -323,7 +331,6 @@
       "expirationDate": "Fecha de vencimiento",
       "premiumAmount": "Monto de la prima",
       "coverageAmount": "Monto de cobertura"
-
     },
     "actions": {
       "viewDetails": "Ver detalle",
@@ -402,7 +409,6 @@
       "rejected": "Rechazado",
       "closed": "Cerrado",
       "cancelled": "Cancelado"
-
     },
     "form": {
       "createTitle": "Registrar siniestro vehicular",
@@ -434,7 +440,6 @@
     "messages": {
       "created": "Siniestro vehicular registrado correctamente.",
       "cancelled": "Siniestro cancelado correctamente."
-
     },
     "errors": {
       "load": "No se pudieron cargar los siniestros vehiculares.",
@@ -450,7 +455,10 @@
   "footer": {
     "description": "Protección digital sencilla para acompañarte en cada etapa.",
     "navigationLabel": "Enlaces del pie de página",
-    "copyright": "© {year} Livva Care. Todos los derechos reservados."
+    "copyright": "© {year} Livva Care. Todos los derechos reservados.",
+    "legalLabel": "Información legal",
+    "terms": "Términos y Condiciones",
+    "privacy": "Política de Privacidad"
   },
   "auth": {
     "register": {
@@ -479,7 +487,8 @@
       "submit": "Iniciar sesión",
       "signingIn": "Iniciando sesión...",
       "noAccount": "¿No tienes una cuenta?",
-      "createAccount": "Crear cuenta"
+      "createAccount": "Crear cuenta",
+      "sessionExpired": "Tu sesión ha expirado. Vuelve a iniciar sesión para continuar donde te quedaste."
     },
     "errors": {
       "emailAlreadyExists": "Ya existe una cuenta con este correo.",
@@ -498,7 +507,6 @@
       "registered": "Cuenta creada correctamente. Ahora puedes iniciar sesión."
     }
   },
-
   "profile": {
     "pageTitle": "Mi perfil",
     "sectionLabel": "Información personal",
@@ -545,7 +553,6 @@
       "update": "No se pudo actualizar el perfil."
     }
   },
-
   "notifications": {
     "pageTitle": "Notificaciones",
     "sectionLabel": "Centro de notificaciones",
@@ -569,7 +576,8 @@
     },
     "types": {
       "policyExpiration": "La póliza {policyNumber} vencerá el {expirationDate}. Revisa su información y solicita la renovación si corresponde.",
-      "default": "Tienes una nueva notificación."
+      "default": "Tienes una nueva notificación.",
+      "applicationApproved": "Tu solicitud fue aprobada. La póliza {policyNumber} ya está activa y puedes revisarla en Pólizas."
     },
     "messages": {
       "allMarkedAsRead": "Todas las notificaciones fueron marcadas como leídas."
@@ -679,6 +687,134 @@
       "activate": "No se pudo activar la suscripción.",
       "cancel": "No se pudo cancelar la suscripción.",
       "payment": "No se pudo completar el pago sandbox."
+    }
+  },
+  "indemnities": {
+    "pageTitle": "Indemnizaciones de seguro de vida",
+    "sectionLabel": "Gestión de indemnizaciones",
+    "title": "Indemnizaciones de seguro de vida",
+    "description": "Solicita la indemnización de una póliza de vida para uno de sus beneficiarios y sigue cada etapa de su evaluación.",
+    "empty": "No hay solicitudes de indemnización registradas para tus pólizas de vida.",
+    "loading": "Cargando solicitudes de indemnización",
+    "noActivePolicies": "Necesitas una póliza de vida activa con beneficiarios registrados para solicitar una indemnización.",
+    "fields": {
+      "number": "Número",
+      "request": "Solicitud",
+      "policy": "Póliza de vida",
+      "beneficiary": "Beneficiario",
+      "requestDate": "Fecha de solicitud",
+      "amount": "Monto solicitado",
+      "description": "Motivo de la solicitud",
+      "status": "Estado",
+      "resolvedAt": "Resuelta el"
+    },
+    "statuses": {
+      "submitted": "Enviada",
+      "under_review": "En revisión",
+      "approved": "Aprobada",
+      "rejected": "Rechazada",
+      "paid": "Pagada"
+    },
+    "form": {
+      "createTitle": "Solicitar indemnización",
+      "hint": "La aseguradora revisará la solicitud y verás cada cambio de estado en su historial.",
+      "selectPolicy": "Selecciona una póliza de vida activa",
+      "selectBeneficiary": "Selecciona un beneficiario de la póliza",
+      "optional": "opcional"
+    },
+    "actions": {
+      "add": "Solicitar indemnización",
+      "column": "Acciones",
+      "viewStatus": "Ver estado",
+      "cancel": "Cancelar",
+      "save": "Enviar solicitud",
+      "close": "Cerrar"
+    },
+    "history": {
+      "title": "Historial de la solicitud",
+      "empty": "No hay cambios de estado registrados.",
+      "changedAt": "Fecha de actualización",
+      "comment": "Comentario"
+    },
+    "validation": {
+      "required": "Este campo es obligatorio.",
+      "noBeneficiaries": "Esta póliza no tiene beneficiarios. Registra uno primero en Vida > Beneficiarios.",
+      "requestDate": "Ingresa una fecha válida que no sea posterior a hoy.",
+      "description": "Describe el motivo con entre 5 y 1000 caracteres.",
+      "amount": "Ingresa un monto mayor a cero o deja el campo vacío."
+    },
+    "messages": {
+      "created": "Solicitud de indemnización enviada.",
+      "createdDetail": "Tu solicitud #{number} ya está en revisión por la aseguradora. Puedes seguirla desde esta página."
+    },
+    "errors": {
+      "load": "No se pudieron cargar las solicitudes de indemnización.",
+      "create": "No se pudo enviar la solicitud de indemnización.",
+      "notFound": "La póliza o el beneficiario seleccionado ya no existe.",
+      "retryHint": "Revisa la información e inténtalo de nuevo. Si el problema continúa, vuelve a iniciar sesión."
+    }
+  },
+  "catalog": {
+    "pageTitle": "Catálogo de seguros",
+    "sectionLabel": "Catálogo de seguros",
+    "title": "Encuentra y compara seguros",
+    "description": "Revisa los seguros vehiculares y de vida que ofrecen nuestras aseguradoras aliadas, compara hasta tres productos lado a lado y solicita el que mejor se ajuste a ti.",
+    "typeLabel": "Tipo de seguro",
+    "types": {
+      "vehicle": "Seguro vehicular",
+      "life": "Seguro de vida"
+    },
+    "loading": "Cargando productos de seguro",
+    "empty": "Por ahora no hay productos activos de este tipo.",
+    "fields": {
+      "insurer": "Aseguradora",
+      "premium": "Prima",
+      "coverage": "Cobertura",
+      "coveragePerSol": "Cobertura por S/ 1 de prima"
+    },
+    "glossary": {
+      "title": "¿Qué significan estos términos?",
+      "premium": "El monto que pagas para mantener el seguro activo.",
+      "coverage": "El monto máximo que paga la aseguradora si ocurre el evento asegurado.",
+      "coveragePerSol": "Cuánta cobertura obtienes por cada sol que pagas. Un valor más alto significa más protección por tu dinero.",
+      "claimTerm": "Siniestro",
+      "claim": "El reporte que registras cuando ocurre un evento asegurado, por ejemplo un accidente vehicular.",
+      "beneficiaryTerm": "Beneficiario",
+      "beneficiary": "La persona que recibe la indemnización del seguro de vida."
+    },
+    "actions": {
+      "compare": "Agregar a la comparación",
+      "request": "Solicitar este seguro",
+      "clear": "Limpiar",
+      "openComparison": "Comparar",
+      "close": "Cerrar"
+    },
+    "comparison": {
+      "title": "Comparación de seguros",
+      "description": "Compara las cifras principales de los productos seleccionados. Las etiquetas destacan la mejor opción en cada criterio.",
+      "attribute": "Criterio",
+      "next": "Siguiente paso",
+      "remove": "Quitar {name} de la comparación",
+      "lowestPremium": "Prima más baja",
+      "highestCoverage": "Mayor cobertura",
+      "bestValue": "Mejor relación",
+      "selected": "{count} de {max} productos seleccionados",
+      "barLabel": "Productos seleccionados para comparar",
+      "limitReached": "Puedes comparar hasta {max} productos a la vez.",
+      "differentType": "Solo puedes comparar productos del mismo tipo de seguro."
+    },
+    "errors": {
+      "load": "No se pudo cargar el catálogo de seguros. Revisa tu conexión e inténtalo de nuevo."
+    }
+  },
+  "demoReview": {
+    "approved": {
+      "summary": "Solicitud #{number} aprobada",
+      "detail": "La aseguradora aprobó tu solicitud. La póliza {policyNumber} ya está activa."
+    },
+    "failed": {
+      "summary": "La solicitud #{number} sigue en revisión",
+      "detail": "La aseguradora no pudo completar la revisión. Revisa su estado en unos minutos."
     }
   }
 }

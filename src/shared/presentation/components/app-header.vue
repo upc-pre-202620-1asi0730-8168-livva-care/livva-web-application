@@ -40,7 +40,8 @@ const vehicleSectionActive = computed(() =>
 
 const lifeSectionActive = computed(() =>
     route.path.startsWith('/life-applications') ||
-    route.path.startsWith('/beneficiaries')
+    route.path.startsWith('/beneficiaries') ||
+    route.path.startsWith('/indemnity-requests')
 );
 
 const closeMenus = () => {
@@ -112,7 +113,7 @@ watch(
       <router-link
           class="app-logo"
           to="/"
-          aria-label="Livva home"
+          :aria-label="t('app.homeLabel')"
           @click="closeMenus"
       >
         Livva<span>.</span>
@@ -134,6 +135,13 @@ watch(
             @click="closeMenus"
         >
           {{ t('navigation.about') }}
+        </router-link>
+
+        <router-link
+            to="/insurance-products"
+            @click="closeMenus"
+        >
+          {{ t('navigation.catalog') }}
         </router-link>
 
         <router-link
@@ -213,6 +221,14 @@ watch(
             >
               <i class="pi pi-users"></i>
               {{ t('navigation.beneficiaries') }}
+            </router-link>
+
+            <router-link
+                to="/indemnity-requests"
+                @click="closeMenus"
+            >
+              <i class="pi pi-wallet"></i>
+              {{ t('navigation.indemnities') }}
             </router-link>
           </div>
         </details>

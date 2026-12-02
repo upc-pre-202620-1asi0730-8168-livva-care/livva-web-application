@@ -1,4 +1,5 @@
 <script setup>
+import { formatDisplayDate } from '../../../shared/presentation/utils/date-format.js';
 import { computed, onBeforeUnmount, onMounted } from 'vue';
 import { storeToRefs } from 'pinia';
 import { useI18n } from 'vue-i18n';
@@ -50,9 +51,7 @@ const canRequestRenewal = computed(() =>
 );
 
 const formatDate = (date) =>
-    new Intl.DateTimeFormat(localeCode.value).format(
-        new Date(`${date}T00:00:00`)
-    );
+    formatDisplayDate(date, localeCode.value);
 
 const formatDateTime = (date) =>
     new Intl.DateTimeFormat(localeCode.value, {
@@ -173,7 +172,7 @@ onBeforeUnmount(() => {
     <div v-if="loading" class="policies-state">
       <pv-progress-spinner
           stroke-width="4"
-          aria-label="Loading policy details"
+          :aria-label="t('app.loading')"
       />
     </div>
 
@@ -275,7 +274,7 @@ onBeforeUnmount(() => {
         >
           <pv-progress-spinner
               stroke-width="4"
-              aria-label="Loading renewals"
+              :aria-label="t('app.loading')"
           />
         </div>
 
